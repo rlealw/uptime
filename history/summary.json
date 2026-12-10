@@ -4,20 +4,20 @@
     "url": "http://trackingpy.idretail.com/o3web/",
     "icon": "https://icons.duckduckgo.com/ip3/trackingpy.idretail.com.ico",
     "slug": "portal84",
-    "status": "down",
-    "uptime": "98.60%",
-    "uptimeDay": "64.84%",
-    "uptimeWeek": "94.98%",
-    "uptimeMonth": "96.08%",
-    "uptimeYear": "94.44%",
+    "status": "up",
+    "uptime": "98.57%",
+    "uptimeDay": "49.73%",
+    "uptimeWeek": "87.80%",
+    "uptimeMonth": "94.43%",
+    "uptimeYear": "94.31%",
     "time": 2248,
-    "timeDay": 7857,
-    "timeWeek": 4575,
-    "timeMonth": 2414,
-    "timeYear": 2188,
+    "timeDay": 1090,
+    "timeWeek": 4227,
+    "timeMonth": 2397,
+    "timeYear": 2187,
     "dailyMinutesDown": {
-      "2026-01-29": 337,
       "2026-01-30": 329,
+      "2026-01-29": 296,
       "2026-01-31": 601,
       "2026-02-01": 514,
       "2026-02-02": 278,
@@ -124,8 +124,9 @@
       "2026-11-13": 200,
       "2026-11-18": 109,
       "2026-11-17": 269,
-      "2026-12-09": 423,
-      "2026-12-08": 84
+      "2026-12-09": 514,
+      "2026-12-08": 84,
+      "2026-12-10": 633
     }
   }
 ]
